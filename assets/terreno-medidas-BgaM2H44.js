@@ -1,0 +1,1 @@
+var e=e=>`${new Intl.NumberFormat(`es-MX`,{minimumFractionDigits:1,maximumFractionDigits:e<100?2:1}).format(e)} m`;export{e as t};
