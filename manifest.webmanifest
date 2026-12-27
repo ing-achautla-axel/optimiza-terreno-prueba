@@ -1,0 +1,17 @@
+{
+  "name": "Optimiza Terreno",
+  "short_name": "Terreno",
+  "description": "Diseña y optimiza un espacio en 3D sobre un terreno real.",
+  "lang": "es-MX",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#dfe5df",
+  "theme_color": "#dfe5df",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icono-recorte.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
